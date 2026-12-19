@@ -19,6 +19,24 @@ def welcome():
     print("=" * 40)
 
 
+def show_git_commands():
+    print("\n--- Useful Git Commands ---")
+
+    commands = {
+        "git init": "Initialize repository",
+        "git status": "Check repository status",
+        "git add .": "Stage changes",
+        "git commit": "Save changes",
+        "git push": "Push changes to GitHub",
+        "git pull": "Get latest changes",
+        "git branch": "View branches"
+    }
+
+    for command, description in commands.items():
+        print(f"{command:<15} : {description}")
+
+
 if __name__ == "__main__":
     welcome()
+    show_git_commands()
 ```
